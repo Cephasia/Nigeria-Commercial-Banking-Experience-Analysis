@@ -186,7 +186,7 @@ The methodology can easily be extended to evaluate customer experience across ot
 
 # 👨‍💻 Author
 
-**Opeyemi (Ismail) Peter**
+**Opeyemi Peter Ismail**
 
 Data Analyst | Business Intelligence
 
